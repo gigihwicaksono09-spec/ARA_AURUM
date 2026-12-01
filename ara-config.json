@@ -1,5 +1,5 @@
 {
-  "configVersion": 46,
+  "configVersion": 47,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.19",
+    "id": "v4.10.20",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.19 — Render dari Data Scene (Kirim ke ARA) kini selalu memakai kunci geometri dan kamera, jadi hasilnya lebih konsisten dengan model. Bentuk plafon (bulkhead, undakan, lengkung) juga lebih terjaga. Update terpasang otomatis saat aplikasi dibuka.",
-    "msg_en": "ARA 4.10.19 — Renders from Data Scene (Send to ARA) now always use the geometry and camera lock, so results stay closer to the model. Ceiling shapes (bulkheads, steps, curves) are kept better too. The update installs automatically when the app opens."
+    "msg_id": "ARA 4.10.20 — Kirim kritik, saran & lapor bug langsung dari ARA (ikon gelembung obrolan di atas). Balasan 'something went wrong' dari Gemini kini langsung dikirim ulang, pesan 'Gagal Kirim — lampiran lama' sudah diperbaiki, dan ada tombol video Tutorial. Update terpasang otomatis saat aplikasi dibuka.",
+    "msg_en": "ARA 4.10.20 — Send feedback and bug reports straight from ARA (chat-bubble icon at the top). Gemini's 'something went wrong' replies are now resent right away, the recurring 'Send failed — old attachment' error is fixed, and there is a new Tutorial video button. The update installs automatically when the app opens."
   },
   "geminiMode": {
     "aktif": true,
