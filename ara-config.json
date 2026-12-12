@@ -1,5 +1,5 @@
 {
-  "configVersion": 47,
+  "configVersion": 48,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.20",
+    "id": "v4.10.21",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.20 — Kirim kritik, saran & lapor bug langsung dari ARA (ikon gelembung obrolan di atas). Balasan 'something went wrong' dari Gemini kini langsung dikirim ulang, pesan 'Gagal Kirim — lampiran lama' sudah diperbaiki, dan ada tombol video Tutorial. Update terpasang otomatis saat aplikasi dibuka.",
-    "msg_en": "ARA 4.10.20 — Send feedback and bug reports straight from ARA (chat-bubble icon at the top). Gemini's 'something went wrong' replies are now resent right away, the recurring 'Send failed — old attachment' error is fixed, and there is a new Tutorial video button. The update installs automatically when the app opens."
+    "msg_id": "ARA 4.10.21: pilih akun Google untuk Gemini dan Flow di Sistem → Akun, jadi akun tidak berpindah sendiri. Mesin Flow bekerja lagi, dan gambar acuan yang gagal menempel tidak lagi dikirim diam-diam. Update terpasang otomatis saat aplikasi dibuka.",
+    "msg_en": "ARA 4.10.21: pick your Google account for Gemini and Flow in System → Accounts, so it never changes by itself. The Flow engine works again, and a reference image that fails to attach is no longer sent silently. The update installs automatically when you open the app."
   },
   "geminiMode": {
     "aktif": true,
