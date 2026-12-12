@@ -1,5 +1,5 @@
 {
-  "configVersion": 48,
+  "configVersion": 49,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -66,8 +66,8 @@
     "id": "v4.10.21",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.21: pilih akun Google untuk Gemini dan Flow di Sistem → Akun, jadi akun tidak berpindah sendiri. Mesin Flow bekerja lagi, dan gambar acuan yang gagal menempel tidak lagi dikirim diam-diam. Update terpasang otomatis saat aplikasi dibuka.",
-    "msg_en": "ARA 4.10.21: pick your Google account for Gemini and Flow in System → Accounts, so it never changes by itself. The Flow engine works again, and a reference image that fails to attach is no longer sent silently. The update installs automatically when you open the app."
+    "msg_id": "ARA 4.10.21: pilih akun Google untuk Gemini dan Flow di Sistem → Akun, jadi akun tidak berpindah sendiri. Mesin Flow bekerja lagi, dan gambar acuan yang gagal menempel tidak lagi dikirim diam-diam. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.21: pick your Google account for Gemini and Flow in System → Accounts, so it never changes by itself. The Flow engine works again, and a reference image that fails to attach is no longer sent silently. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
