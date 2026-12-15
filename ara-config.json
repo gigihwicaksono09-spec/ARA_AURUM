@@ -1,5 +1,5 @@
 {
-  "configVersion": 50,
+  "configVersion": 51,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.22",
+    "id": "v4.10.23",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.22: semua pilihan kini bergambar (kamera, aperture, white balance, orang, efek, Mode Visualisasi & Analisis), jadi hasilnya terlihat sebelum dipilih. Ada logo software 3D, panel render bergerak saat mesin bekerja, dan Flow lebih stabil. Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.10.22: every option now has a picture (camera, aperture, white balance, people, effects, Visualization & Analysis modes), so you see the result before you pick. Plus 3D software logos, a moving render panel while the engine works, and a steadier Flow engine. Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.10.23: ARA VIDMAX dibuka — render jadi video sinematik di dalam ARA. Video Cerita kemarin adalah akses coba gratis; kini gratis sampai 20 Desember, sesudahnya khusus lisensi VIDMAX. Pilih mesin Flow atau Gemini, atur durasi & busana, unggah gambar sendiri. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.23: ARA VIDMAX is open — cinematic video from a render inside ARA. Story Video was a free trial; it stays free until 20 December, then needs a VIDMAX license. Pick Flow or Gemini, set length & outfits, upload your own image. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
@@ -80,5 +80,6 @@
       "Rendah",
       "Low"
     ]
-  }
+  },
+  "videoCeritaGratisSampai": "2026-12-20T23:59:59+07:00"
 }
