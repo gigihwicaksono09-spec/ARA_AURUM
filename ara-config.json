@@ -1,5 +1,5 @@
 {
-  "configVersion": 51,
+  "configVersion": 52,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.23",
+    "id": "v4.10.24",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.23: ARA VIDMAX dibuka — render jadi video sinematik di dalam ARA. Video Cerita kemarin adalah akses coba gratis; kini gratis sampai 20 Desember, sesudahnya khusus lisensi VIDMAX. Pilih mesin Flow atau Gemini, atur durasi & busana, unggah gambar sendiri. Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.10.23: ARA VIDMAX is open — cinematic video from a render inside ARA. Story Video was a free trial; it stays free until 20 December, then needs a VIDMAX license. Pick Flow or Gemini, set length & outfits, upload your own image. Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.10.24: perbaikan video. Video Gemini kini jalan di semua tampilan akun, sisa perintah lama dibersihkan otomatis, dan Flow bisa membuat project di tampilan beranda baru. Video Cerita masih gratis sampai 20 Desember. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.24: video fixes. Gemini video now works on every account layout, leftover prompts are cleared automatically, and Flow can create a project on the new homepage. Story Video stays free until 20 December. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
