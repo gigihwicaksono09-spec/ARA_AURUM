@@ -1,5 +1,5 @@
 {
-  "configVersion": 52,
+  "configVersion": 53,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.24",
+    "id": "v4.10.25",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.24: perbaikan video. Video Gemini kini jalan di semua tampilan akun, sisa perintah lama dibersihkan otomatis, dan Flow bisa membuat project di tampilan beranda baru. Video Cerita masih gratis sampai 20 Desember. Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.10.24: video fixes. Gemini video now works on every account layout, leftover prompts are cleared automatically, and Flow can create a project on the new homepage. Story Video stays free until 20 December. Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.10.25: video Flow kini jalan di akun Google Plus/Pro, gambar yang gagal terunggah ke Gemini dicoba ulang otomatis, dan Video Cerita menyimpan video sendiri ke folder Video › ARA Video Cerita, mengingat setelan, serta bisa simpan preset. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.25: Flow video now works on Google Plus/Pro accounts, images that fail to upload to Gemini are retried automatically, and Story Video saves videos to Videos › ARA Video Cerita, remembers your settings and lets you save presets. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
