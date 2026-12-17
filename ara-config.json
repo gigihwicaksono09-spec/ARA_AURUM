@@ -1,5 +1,5 @@
 {
-  "configVersion": 53,
+  "configVersion": 54,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.25",
+    "id": "v4.10.26",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.25: video Flow kini jalan di akun Google Plus/Pro, gambar yang gagal terunggah ke Gemini dicoba ulang otomatis, dan Video Cerita menyimpan video sendiri ke folder Video › ARA Video Cerita, mengingat setelan, serta bisa simpan preset. Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.10.25: Flow video now works on Google Plus/Pro accounts, images that fail to upload to Gemini are retried automatically, and Story Video saves videos to Videos › ARA Video Cerita, remembers your settings and lets you save presets. Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.10.26: Video Cerita kini punya 34 Preset Eksklusif 8 View (termasuk Sinematografi Film Murni, Lipat Kota, Air Melayang, Levitasi, Voxel, Stop-Motion, Rewind), gerak kamera lebih hidup, kunci adegan A/B/C, serta tombol lokal 0 kredit (Grade Film, Gemetar, Balik). Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.26: Story Video now includes 34 8-view Exclusive Presets (Pure Cinema, Folding City, Floating Water, Levitation, Voxel, Stop-Motion, Rewind), smoother camera movement, Scene Lock A/B/C, and local 0-credit finishing (Film Grade, Shake, Reverse). Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
