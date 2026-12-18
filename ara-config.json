@@ -1,5 +1,5 @@
 {
-  "configVersion": 55,
+  "configVersion": 56,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -63,11 +63,11 @@
     }
   },
   "announcement": {
-    "id": "v4.10.27",
+    "id": "v4.10.28",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.10.27: login Gemini tidak lagi berputar-putar bila akun Google yang dipilih sudah keluar, preset Voxel 3D kini hanya memakai bahan yang ada di gambar Anda, dan perlindungan resep ARA diperkuat (hasil render tidak berubah). Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.10.27: Gemini login no longer loops when the selected Google account has signed out, the 3D Voxel presets now only use materials visible in your image, and ARA's prompt engine is better protected (render results unchanged). Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.10.28: menu baru Sudut Lain membuat foto dari sudut lain dari satu render, atau mengambil sudut langsung dari model SketchUp Anda. Video kini terkumpul di Galeri Video, dan Studio Video lebih mudah dikendalikan. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.10.28: the new Angles menu creates photos from other camera angles out of one render, or pulls the angle straight from your SketchUp model. Your videos are now collected in the Video Gallery, and Video Studio is easier to control. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
