@@ -14,7 +14,7 @@
 
 Setelah terpasang, versi baru terpasang otomatis setiap kali ARA dibuka.
 
-📺 **Panduan lengkap:** [Bahasa Indonesia](https://youtu.be/nSwDVfrmlOQ) · [English](https://youtu.be/yC0garhDLo8)
+📺 **Panduan lengkap:** [Bahasa Indonesia](https://youtu.be/v7NmhkvX5yE) · [English](https://youtu.be/MZAwtm0xgLY)
 
 ![Fitur ARA AURUM](gambar/2-fitur-ara.jpg)
 
