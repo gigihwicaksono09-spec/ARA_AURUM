@@ -1,5 +1,5 @@
 {
-  "configVersion": 59,
+  "configVersion": 60,
   "minAppVersion": "5.0.0",
   "webSelectors": {
     "textbox": [
@@ -12,7 +12,8 @@
     "send": [
       "button[aria-label=\"Send message\"]",
       "button[aria-label=\"Kirim pesan\"]",
-      "button[data-testid=\"send-button\"]"
+      "button[data-testid=\"send-button\"]",
+      "button[data-test-id=\"send-button\"]"
     ],
     "dropzone": [
       "input[type=\"file\"]",
@@ -26,7 +27,8 @@
       "[aria-label*=\"Loading\" i]",
       "[aria-label*=\"Memuat\" i]",
       "mat-progress-spinner",
-      "[class*=\"loading\" i][class*=\"indicator\" i]"
+      "[class*=\"loading\" i][class*=\"indicator\" i]",
+      "[data-test-id=\"stop-button\"]"
     ],
     "resultImg": {
       "minSize": 200,
@@ -63,18 +65,21 @@
     }
   },
   "announcement": {
-    "id": "v4.11.1",
+    "id": "v4.11.2",
     "level": "info",
     "showOnce": true,
-    "msg_id": "ARA 4.11.1: foto dari Gemini kembali berukuran penuh (sebelumnya tersimpan setengah ukuran). Render lewat Flow, Notasi, dan Deck diperbaiki, plugin SketchUp dan AutoCAD ikut diperbarui. Tekan Download Update saat kotaknya muncul, lalu Restart.",
-    "msg_en": "ARA 4.11.1: photos from Gemini are saved at full size again (they had been saved at half size). Flow renders, Notation and Deck are fixed, and the SketchUp and AutoCAD plugins are updated too. Press Download Update when the box appears, then restart."
+    "msg_id": "ARA 4.11.2 penting: Google sedang mengganti tampilan Gemini, dan ARA versi lama bisa menyimpan foto kiriman Anda sebagai hasil render. Versi ini membetulkannya. ARA dan pluginnya kini juga tersedia dalam bahasa Inggris. Tekan Download Update saat kotaknya muncul, lalu Restart.",
+    "msg_en": "ARA 4.11.2 is important: Google is rolling out a new Gemini look, and older ARA versions could save your own uploaded photo as the render result. This version fixes it. ARA and its plugins are now fully in English too. Press Download Update when the box appears, then restart."
   },
   "geminiMode": {
     "aktif": true,
     "urutan": [
       "Hydrogen",
+      "Helium",
       "Pro",
-      "Flash"
+      "Flash",
+      "Bantuan sehari-hari",
+      "Everyday help"
     ],
     "tingkat": [
       "Rendah",
